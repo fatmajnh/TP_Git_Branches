@@ -1,2 +1,2 @@
 Version initiale de l'application.Nouvelle fonctionnalité ajoutée dans feature1
-Ligne modifiée par A.
+Ligne modifiée par B.
